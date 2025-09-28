@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدل شهر - واقعیت افزوده</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 20px;
+      background: #c0adad;
+      margin: 0;
+    }
+    .container {
+      max-width: 400px;
+      margin: 50px auto;
+      background: rgb(241, 238, 238);
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    .ar-button {
+      display: block;
+      background: #007bff;
+      color: white;
+      text-decoration: none;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .scenario-buttons {
+      display: flex;
+      gap: 10px;
+      margin: 15px 0;
+    }
+    .scenario-btn {
+      flex: 1;
+      background: #28a745;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .back-btn {
+      background: #c24b21;
+    }
+    .hidden {
+      display: none;
+    }
+    .current-model {
+      background: #ffc107;
+      color: #000;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .ai-analysis-box {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border-radius: 15px;
+      padding: 20px;
+      margin: 25px 0;
+      text-align: right;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .ai-analysis-box h3 {
+      margin-top: 0;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .ai-analysis-content {
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 15px;
+      text-align: justify;
+      line-height: 1.6;
+      font-size: 14px;
+      max-height: 200px;
+      overflow-y: auto;
+    }
+    .ai-icon {
+      font-size: 24px;
+    }
+    .ai-tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin: 5px 3px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div style="text-align: center; margin: 20px 0;">
+  <img src="https://uploadkon.ir/uploads/b70d28_252020.jpg" alt="مدل شهر" style="max-width: 500px; width: 100%; height: auto;">
+</div>
+
+
+
+    <p>نمایش در واقعیت افزوده با کنترل لمسی کامل</p>
+
+    <div id="currentModel" class="current-model">مدل فعلی: مدل شهر 1</div>
+
+    <div id="status" style="padding: 10px; border-radius: 5px; margin: 15px 0;">در حال بررسی...</div>
+
+    <a id="arLink" class="ar-button" style="display: none;">🚀 مشاهده در واقعیت افزوده</a>
+
+    <div id="scenarioButtons" class="scenario-buttons hidden">
+      <button id="nextScenario" class="scenario-btn">سناریو بعدی (مدل 2)</button>
+      <button id="backScenario" class="scenario-btn back-btn hidden">بازگشت (مدل 1)</button>
+    </div>
+
+    <!-- مقایسه تصویری ساخت‌وساز منطقه ولیعصر تبریز -->
+    <div style="margin: 30px 0;">
+      <h3 style="text-align: right;">📸 مقایسه ساخت‌وساز منطقه ولیعصر تبریز</h3>
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <div>
+          <p style="text-align: right; font-weight: bold;">سال 2003</p>
+          <img src="https://uploadkon.ir/uploads/753828_2520033.jpg" alt="ساخت‌وساز در سال 2003" style="width: 100%; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        </div>
+        <div>
+          <p style="text-align: right; font-weight: bold;">سال 2025</p>
+          <img src="https://uploadkon.ir/uploads/2c7c28_2520255.jpg" alt="ساخت‌وساز در سال 2025" style="width: 100%; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        </div>
+      </div>
+    </div>
+
+    <!-- باکس تحلیل هوش مصنوعی -->
+    <div class="ai-analysis-box">
+      <h3><span class="ai-icon">🤖</span> تحلیل هوش مصنوعی: منطقه ولیعصر تبریز</h3>
+      <div>
+        <span class="ai-tag">ساخت و ساز</span>
+        <span class="ai-tag">فضای سبز</span>
+        <span class="ai-tag">توسعه شهری</span>
+      </div>
+      <div class="ai-analysis-content">
+        <p><strong>تحلیل توسعه ساخت و ساز و فضای سبز در منطقه ولیعصر تبریز:</strong></p>
+        <p>منطقه ولیعصر تبریز یکی از مناطق در حال توسعه این کلانشهر است که با چالش‌های متعددی در زمینه تعادل بین ساخت‌وساز و حفظ فضای سبز روبرو می‌باشد.</p>
+        <p><strong>وضعیت فعلی ساخت‌وساز:</strong></p>
+        <ul>
+          <li>افزایش قابل توجه پروژه‌های مسکونی و تجاری</li>
+          <li>تمرکز بر ساخت مجتمع‌های چندمنظوره</li>
+          <li>چالش تراکم‌سازی و تأثیر بر زیرساخت‌ها</li>
+        </ul>
+        <p><strong>وضعیت فضای سبز:</strong></p>
+        <ul>
+          <li>کمبود پارک‌های محلی نسبت به جمعیت</li>
+          <li>فرصت‌های توسعه کریدورهای سبز</li>
+          <li>نیاز به برنامه‌ریزی برای افزایش سطوح نفوذپذیر</li>
+        </ul>
+        <p><strong>پیشنهادات توسعه پایدار:</strong></p>
+        <ul>
+          <li>ایجاد بام‌های سبز در ساختمان‌های جدید</li>
+          <li>طراحی پارک‌های محله‌ای در فاصله دسترسی پیاده</li>
+          <li>استفاده از مصالح سازگار با محیط زیست</li>
+          <li>حفظ و توسعه شبکه پیاده‌روی و دوچرخه‌سواری</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="text-align: right; margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 10px;">
+      <h3>📋 راهنمای کنترل لمسی:</h3>
+      <ol style="padding-right: 20px;">
+        <li>🖐️ <strong>با یک انگشت</strong> - جابجا کردن مدل</li>
+        <li>🤏 <strong>با دو انگشت (Pinch)</strong> - بزرگ و کوچک کردن</li>
+        <li>🔄 <strong>با دو انگشت (چرخش)</strong> - چرخاندن مدل</li>
+        <li>👆 <strong>ضربه دوبل</strong> - بازنشانی موقعیت</li>
+      </ol>
+    </div>
+  </div>
+
+  <script>
+    // مدل‌های مختلف
+    const models = [
+      { name: 'مدل شهر 1', file: 'model.glb' },
+      { name: 'مدل شهر 2', file: 'modelll.glb' }
+    ];
+    
+    let currentModelIndex = 0;
+    const statusDiv = document.getElementById('status');
+    const arLink = document.getElementById('arLink');
+    const scenarioButtons = document.getElementById('scenarioButtons');
+    const nextScenarioBtn = document.getElementById('nextScenario');
+    const backScenarioBtn = document.getElementById('backScenario');
+    const currentModelDiv = document.getElementById('currentModel');
+
+    // ساخت لینک AR برای مدل فعلی
+    function setupARLink() {
+      const currentModel = models[currentModelIndex];
+      const modelUrl = window.location.href.replace(/\/[^\/]*$/, '/') + currentModel.file;
+      const arUrl = `intent://arvr.google.com/scene-viewer/1.0?file=${encodeURIComponent(modelUrl)}&mode=ar_only&title=${encodeURIComponent(currentModel.name)}&enable_rotation=true&enable_scale=true&resizable=true&enable_pan=true&min_scale=0.01&max_scale=10.0#Intent;scheme=https;package=com.google.ar.core;action=android.intent.action.VIEW;end;`;
+      arLink.href = arUrl;
+      arLink.innerHTML = `🚀 مشاهده ${currentModel.name} در واقعیت افزوده`;
+      arLink.style.display = 'block';
+      currentModelDiv.textContent = `مدل فعلی: ${currentModel.name}`;
+      backScenarioBtn.classList.toggle('hidden', currentModelIndex === 0);
+      nextScenarioBtn.textContent = currentModelIndex === 0 ? 'سناریو بعدی (مدل 2)' : 'بازگشت (مدل 1)';
+    }
+
+    // تغییر به مدل بعدی
+    function nextModel() {
+      currentModelIndex = 1;
+      checkModelFile(models[currentModelIndex].file);
+    }
+
+    // بازگشت به مدل اول
+    function backModel() {
+      currentModelIndex = 0;
+      checkModelFile(models[currentModelIndex].file);
+    }
+
+    // بررسی وجود فایل مدل
+    function checkModelFile(modelFile) {
+      statusDiv.innerHTML = `🔍 در حال بررسی فایل ${modelFile}...`;
+      statusDiv.style.background = '#d1ecf1';
+      statusDiv.style.color = '#0c5460';
+      
+      fetch(modelFile, { method: 'HEAD' })
+        .then(response => {
+          if (response.ok) {
+            statusDiv.innerHTML = `✅ فایل ${modelFile} پیدا شد - کنترل لمسی فعال است`;
+            statusDiv.style.background = '#d4edda';
+            statusDiv.style.color = '#155724';
+            scenarioButtons.classList.remove('hidden');
+            setupARLink();
+          } else {
+            statusDiv.innerHTML = `❌ فایل ${modelFile} پیدا نشد`;
+            statusDiv.style.background = '#f8d7da';
+            statusDiv.style.color = '#721c24';
+            scenarioButtons.classList.add('hidden');
+            arLink.style.display = 'none';
+          }
+        })
+        .catch(error => {
+          statusDiv.innerHTML = '❌ خطا در اتصال';
+          statusDiv.style.background = '#f8d7da';
+          statusDiv.style.color = '#721c24';
+          scenarioButtons.classList.add('hidden');
+          arLink.style.display = 'none';
+        });
+    }
+
+    // رویدادهای دکمه‌ها
+    nextScenarioBtn.addEventListener('click', nextModel);
+    backScenarioBtn.addEventListener('click', backModel);
+
+    // شروع با بررسی مدل اول
+    checkModelFile(models[0].file);
+  </script>
+</body>
+</html>
